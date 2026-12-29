@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Nos réalisations — BRINO DIGITAL</title>
+    <meta
+      name="description"
+      content="Découvrez les projets web réalisés par BRINO DIGITAL : sites vitrines modernes, adaptés aux téléphones et aux ordinateurs."
+    />
+    <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <!-- =========================================================
+       HEADER : identique à toutes les pages du site.
+       Ne pas modifier ici.
+       ========================================================= -->
+    <header class="header">
+      <div class="container header-inner">
+        <a href="../index.html" class="logo">BRINO<span>DIGITAL</span></a>
+
+        <nav class="nav-desktop">
+          <a href="../index.html">Accueil</a>
+          <a href="services.html">Services</a>
+          <a href="offres.html">Offres</a>
+          <a href="realisations.html" class="active">Réalisations</a>
+          <a href="apropos.html">À propos</a>
+          <a href="contact.html" class="btn-nav">Contact</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+
+      <nav class="nav-mobile" id="navMobile">
+        <a href="../index.html"><i data-lucide="home"></i> Accueil</a>
+        <a href="services.html"><i data-lucide="layers"></i> Services</a>
+        <a href="offres.html"><i data-lucide="tag"></i> Offres</a>
+        <a href="realisations.html"><i data-lucide="image"></i> Réalisations</a>
+        <a href="apropos.html"><i data-lucide="info"></i> À propos</a>
+        <a href="contact.html"><i data-lucide="mail"></i> Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- =========================================================
+         TITRE DE LA PAGE
+         ========================================================= -->
+      <section class="page-header">
+        <div class="container">
+          <h1>NOS RÉALISATIONS</h1>
+          <p>Découvrez les projets web que nous avons conçus et développés.</p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+         SECTION : LISTE DES PROJETS
+         =========================================================
+
+         COMMENT AJOUTER UN NOUVEAU PROJET :
+
+         1. Copiez tout le bloc <article class="card project-card"> ... </article>
+            ci-dessous (entre "DÉBUT DU PROJET" et "FIN DU PROJET").
+
+         2. Collez-le juste après le projet existant, à l'intérieur
+            du <div class="grid-3">.
+
+         3. Modifiez ensuite ces éléments :
+
+            - L'image (src) :
+                Placez votre capture dans :
+                assets/images/realisations/mon-projet.jpg
+                Puis écrivez dans le HTML :
+                src="../assets/images/realisations/mon-projet.jpg"
+
+            - Le texte alt de l'image :
+                Décrivez la capture en une phrase.
+
+            - Le titre du projet (h3) :
+                Le nom court du site (ex : Boutique Élégance).
+
+            - La description (p) :
+                1 à 2 phrases sur ce que fait le site.
+
+            - Les technologies (p class="tech") :
+                Ex : HTML5 · CSS3 · JavaScript
+
+            - Le lien du bouton (href) :
+                L'adresse réelle du site en ligne.
+                Si le site n'est pas encore en ligne, laissez "#".
+
+         4. Enregistrez le fichier.
+
+         5. Supprimez le projet d'exemple si vous n'en voulez plus
+            (le bloc "PROJET D'EXEMPLE" ci-dessous).
+
+         Le site est prêt à accueillir autant de projets que vous voulez :
+         il suffit de copier/coller le bloc.
+         ========================================================= -->
+      <section class="section">
+        <div class="container">
+          <div class="grid-3">
+            <!-- =====================================================
+               DÉBUT DU PROJET D'EXEMPLE
+               (Vous pouvez le supprimer quand vous aurez
+               votre premier vrai projet.)
+               ===================================================== -->
+            <article class="card project-card">
+              <!-- Image de prévisualisation du projet -->
+              <div class="project-img">
+                <img
+                  src="https://picsum.photos/600/400?random=1"
+                  alt="Aperçu du site web de démonstration Brino Digital"
+                />
+              </div>
+
+              <!-- Étiquette pour identifier les projets de démonstration.
+                 À SUPPRIMER pour un vrai projet. -->
+              <span class="demo-tag">Projet de démonstration</span>
+
+              <!-- Nom court du projet -->
+              <h3>Nom du projet</h3>
+
+              <!-- Courte description : ce que fait le site -->
+              <p>
+                Courte description du site : à quoi il sert, à qui il s'adresse.
+              </p>
+
+              <!-- Technologies utilisées -->
+              <p class="tech">HTML5 · CSS3 · JavaScript</p>
+
+              <!-- Bouton pour visiter le site en ligne.
+                 Remplacez "#" par l'adresse réelle du site. -->
+              <a href="#" target="_blank" class="btn btn-outline btn-small">
+                Visiter le site
+              </a>
+            </article>
+            <!-- =====================================================
+               FIN DU PROJET D'EXEMPLE
+               ===================================================== -->
+
+            <!-- ⬇️ COPIEZ LE BLOC CI-DESSUS ICI POUR AJOUTER UN PROJET ⬇️ -->
+          </div>
+
+          <!-- =========================================================
+             MESSAGE SOUS LA GALERIE
+             Vous pouvez modifier ce texte ou le supprimer.
+             ========================================================= -->
+          <p class="tarifs-note">
+            Vous souhaitez que votre site apparaisse ici ?
+            <a href="contact.html">Contactez-nous</a> pour en discuter.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+       FOOTER : identique à toutes les pages.
+       ========================================================= -->
+    <footer class="footer">
+      <div class="container">
+        <p class="logo">BRINO<span>DIGITAL</span></p>
+        <p class="footer-slogan">Votre présence digitale commence ici.</p>
+        <div class="footer-links">
+          <a href="services.html">Services</a>
+          <a href="offres.html">Offres</a>
+          <a href="realisations.html">Réalisations</a>
+          <a href="apropos.html">À propos</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <p class="footer-copy">© 2026 BRINO DIGITAL — Bamako, Mali</p>
+      </div>
+    </footer>
+
+    <!-- =========================================================
+       BARRE DE NAVIGATION MOBILE (BAS DE L'ÉCRAN)
+       ========================================================= -->
+    <nav class="bottom-nav">
+      <a href="../index.html"><i data-lucide="home"></i><span>Accueil</span></a>
+      <a href="services.html"
+        ><i data-lucide="layers"></i><span>Services</span></a
+      >
+      <a href="offres.html"><i data-lucide="tag"></i><span>Offres</span></a>
+      <a href="contact.html"><i data-lucide="mail"></i><span>Contact</span></a>
+    </nav>
+
+    <!-- Bouton WhatsApp flottant -->
+    <a
+      href="https://wa.me/22373101281"
+      target="_blank"
+      class="whatsapp-float"
+      aria-label="Contacter sur WhatsApp"
+    >
+      <i data-lucide="message-circle"></i>
+    </a>
+
+    <!-- Bouton retour en haut -->
+    <button class="back-to-top" id="backToTop" aria-label="Retour en haut">
+      <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

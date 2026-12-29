@@ -1,0 +1,782 @@
+/* =========================================================
+   BRINO DIGITAL — style.css
+   Design blanc, naturel et élégant (mobile-first)
+   ========================================================= */
+
+/* ---------- 1. VARIABLES (modifiez les couleurs ici) ---------- */
+:root {
+  --blanc: #ffffff;
+  --blanc-casse: #f8fafc;
+  --gris-tres-clair: #f1f5f9;
+  --noir-doux: #171717;
+  --gris-texte: #64748b;
+  --bleu: #2563eb;
+  --bleu-clair: #dbeafe;
+
+  --rayon: 12px;
+  --ombre: 0 4px 20px rgba(15, 23, 42, 0.06);
+  --ombre-hover: 0 12px 30px rgba(15, 23, 42, 0.1);
+  --transition: 0.25s ease;
+
+  --max-width: 1120px;
+}
+
+/* ---------- 2. RESET SIMPLE ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--blanc);
+  color: var(--noir-doux);
+  line-height: 1.6;
+  padding-bottom: 72px; /* espace pour la barre mobile */
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--bleu);
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ---------- 3. CONTENEUR ---------- */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 18px;
+}
+
+/* ---------- 4. BOUTONS ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition),
+    background var(--transition);
+  text-align: center;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: var(--bleu);
+  color: var(--blanc);
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+}
+
+.btn-primary:hover {
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+.btn-outline {
+  background: var(--blanc);
+  border-color: #e2e8f0;
+  color: var(--noir-doux);
+}
+
+.btn-outline:hover {
+  border-color: var(--bleu);
+  color: var(--bleu);
+}
+
+.btn-whatsapp {
+  background: #25d366;
+  color: #0b141a;
+}
+
+.btn-small {
+  padding: 9px 16px;
+  font-size: 14px;
+}
+
+.btn-large {
+  padding: 16px 28px;
+  font-size: 16px;
+  width: 100%;
+}
+
+/* ---------- 5. HEADER ---------- */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--gris-tres-clair);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  color: var(--noir-doux);
+}
+
+.logo span {
+  color: var(--bleu);
+}
+
+/* Navigation ordinateur : cachée sur mobile */
+.nav-desktop {
+  display: none;
+}
+
+.nav-desktop a {
+  color: var(--gris-texte);
+  font-size: 15px;
+  font-weight: 500;
+  margin-left: 22px;
+  transition: color var(--transition);
+}
+
+.nav-desktop a:hover,
+.nav-desktop a.active {
+  color: var(--bleu);
+}
+
+.nav-desktop .btn-nav {
+  background: var(--bleu);
+  color: var(--blanc);
+  padding: 9px 18px;
+  border-radius: 8px;
+}
+
+/* Hamburger */
+.hamburger {
+  background: none;
+  border: none;
+  color: var(--noir-doux);
+  cursor: pointer;
+  padding: 6px;
+}
+
+.hamburger svg {
+  width: 26px;
+  height: 26px;
+}
+
+/* Menu mobile déroulant */
+.nav-mobile {
+  display: none;
+  flex-direction: column;
+  padding: 10px 18px 16px;
+  background: var(--blanc);
+  border-top: 1px solid var(--gris-tres-clair);
+}
+
+.nav-mobile.open {
+  display: flex;
+}
+
+.nav-mobile a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 6px;
+  color: var(--gris-texte);
+  font-size: 16px;
+  border-bottom: 1px solid var(--gris-tres-clair);
+}
+
+.nav-mobile a svg {
+  width: 20px;
+  height: 20px;
+  color: var(--bleu);
+}
+
+/* ---------- 6. HERO ---------- */
+.hero {
+  padding: 40px 0 32px;
+  background: var(--blanc);
+}
+
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.hero-label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: var(--bleu);
+  background: var(--bleu-clair);
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--noir-doux);
+  margin-bottom: 16px;
+}
+
+.hero p {
+  color: var(--gris-texte);
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Photographie du hero */
+.hero-image img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+}
+
+/* ---------- 7. SECTIONS ---------- */
+.section {
+  padding: 44px 0;
+}
+
+.section-alt {
+  background: var(--blanc-casse);
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 24px;
+  text-align: center;
+  color: var(--noir-doux);
+}
+
+.page-header {
+  padding: 44px 0 24px;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.page-header p {
+  color: var(--gris-texte);
+  font-size: 15px;
+}
+
+/* Bandeau photographique (page services) */
+.banner-image {
+  margin: 0 0 8px;
+}
+
+.banner-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+}
+
+/* ---------- 8. GRILLES ---------- */
+.grid-4,
+.grid-3,
+.grid-2 {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr; /* une colonne sur mobile */
+}
+
+/* ---------- 9. CARTES ---------- */
+.card {
+  background: var(--blanc);
+  border: 1px solid var(--gris-tres-clair);
+  border-radius: var(--rayon);
+  padding: 20px;
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition),
+    border-color var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ombre-hover);
+  border-color: #e2e8f0;
+}
+
+.card svg {
+  width: 26px;
+  height: 26px;
+  color: var(--bleu);
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--noir-doux);
+}
+
+.card p {
+  color: var(--gris-texte);
+  font-size: 14px;
+}
+
+/* Cartes tarifaires */
+.price-card {
+  text-align: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.price-card.featured {
+  border: 2px solid var(--bleu);
+  box-shadow: 0 8px 30px rgba(37, 99, 235, 0.12);
+}
+
+.badge-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--bleu);
+  color: var(--blanc);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--noir-doux);
+  margin: 12px 0 4px;
+}
+
+.price span {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gris-texte);
+}
+
+.price-desc {
+  color: var(--gris-texte);
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.price-list {
+  text-align: left;
+  margin: 12px 0 20px;
+}
+
+.price-list li {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  color: var(--gris-texte);
+  font-size: 13.5px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--gris-tres-clair);
+}
+
+.price-list svg {
+  width: 16px;
+  height: 16px;
+  color: var(--bleu);
+  flex-shrink: 0;
+  margin-top: 3px;
+  margin-bottom: 0;
+}
+
+.price-card .btn {
+  margin-top: auto;
+}
+
+.tarifs-note {
+  text-align: center;
+  color: var(--gris-texte);
+  font-size: 13px;
+  margin-top: 24px;
+  padding: 14px;
+  background: var(--blanc-casse);
+  border-radius: 10px;
+  border: 1px dashed #e2e8f0;
+}
+
+/* ---------- 10. CTA ---------- */
+.cta {
+  padding: 48px 0;
+  text-align: center;
+  background: var(--bleu-clair);
+}
+
+.cta h2 {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: var(--noir-doux);
+}
+
+.center {
+  text-align: center;
+  margin-top: 24px;
+}
+
+/* ---------- 11. À PROPOS ---------- */
+.about-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about-image img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+}
+
+.about-text p {
+  color: var(--gris-texte);
+  font-size: 16px;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.step {
+  display: flex;
+  gap: 16px;
+  background: var(--blanc);
+  padding: 18px;
+  border-radius: var(--rayon);
+  border: 1px solid var(--gris-tres-clair);
+}
+
+.step-num {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--bleu);
+  color: var(--blanc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.step h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.step p {
+  color: var(--gris-texte);
+  font-size: 14px;
+}
+
+/* ---------- 12. RÉALISATIONS ---------- */
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-img {
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 14px;
+  background: var(--gris-tres-clair);
+}
+
+.project-img img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.demo-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--bleu);
+  background: var(--bleu-clair);
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  align-self: flex-start;
+}
+
+.project-card .tech {
+  font-size: 12px;
+  color: var(--bleu);
+  margin: 8px 0 14px;
+}
+
+.project-card .btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* ---------- 13. PHOTO-CARDS (page services) ---------- */
+.photo-card {
+  background: var(--blanc);
+  border: 1px solid var(--gris-tres-clair);
+  border-radius: var(--rayon);
+  overflow: hidden;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.photo-card p {
+  padding: 12px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--noir-doux);
+  text-align: center;
+}
+
+/* ---------- 14. CONTACT (sans formulaire) ---------- */
+.contact-hero {
+  padding: 56px 0 40px;
+  text-align: center;
+  background: var(--blanc);
+}
+
+.contact-hero h1 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.contact-desc {
+  color: var(--gris-texte);
+  font-size: 16px;
+  max-width: 520px;
+  margin: 0 auto 28px;
+}
+
+.contact-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.contact-list {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  color: var(--gris-texte);
+  border-bottom: 1px solid var(--gris-tres-clair);
+  font-size: 15px;
+}
+
+.contact-list svg {
+  width: 20px;
+  height: 20px;
+  color: var(--bleu);
+}
+
+.center-list li {
+  justify-content: center;
+}
+
+/* ---------- 15. FOOTER ---------- */
+.footer {
+  background: var(--blanc-casse);
+  padding: 36px 0 30px;
+  text-align: center;
+  border-top: 1px solid var(--gris-tres-clair);
+}
+
+.footer-slogan {
+  color: var(--gris-texte);
+  font-size: 14px;
+  margin: 8px 0 18px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.footer-links a {
+  color: var(--gris-texte);
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: var(--bleu);
+}
+
+.footer-copy {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* ---------- 16. BARRE DE NAVIGATION MOBILE (BAS) ---------- */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 90;
+  display: flex;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid var(--gris-tres-clair);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.bottom-nav a {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 10px 0 8px;
+  color: var(--gris-texte);
+  font-size: 11px;
+  font-weight: 500;
+  transition: color var(--transition);
+}
+
+.bottom-nav a svg {
+  width: 22px;
+  height: 22px;
+}
+
+.bottom-nav a.active {
+  color: var(--bleu);
+}
+
+/* ---------- 17. WHATSAPP FLOTTANT ---------- */
+.whatsapp-float {
+  position: fixed;
+  bottom: 86px;
+  right: 16px;
+  z-index: 95;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #0b141a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+  transition: transform var(--transition);
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.08);
+}
+
+.whatsapp-float svg {
+  width: 26px;
+  height: 26px;
+}
+
+/* ---------- 18. RETOUR EN HAUT ---------- */
+.back-to-top {
+  position: fixed;
+  bottom: 86px;
+  right: 78px;
+  z-index: 94;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--blanc);
+  border: 1px solid #e2e8f0;
+  color: var(--bleu);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--ombre);
+}
+
+.back-to-top.show {
+  display: flex;
+}
+
+.back-to-top svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* ---------- 19. RÉDUCTION DES ANIMATIONS ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

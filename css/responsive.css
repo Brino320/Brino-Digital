@@ -1,0 +1,159 @@
+/* =========================================================
+   BRINO DIGITAL — responsive.css
+   Adaptation pour tablettes et ordinateurs
+   Le mobile est déjà géré dans style.css (mobile-first)
+   ========================================================= */
+
+/* ---------- TABLETTES (à partir de 640px) ---------- */
+@media (min-width: 640px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-buttons {
+    flex-direction: row;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero-image img {
+    height: 340px;
+  }
+
+  .banner-image img {
+    height: 280px;
+  }
+
+  .about-image img {
+    height: 320px;
+  }
+
+  .contact-buttons {
+    flex-direction: row;
+  }
+
+  .contact-buttons .btn-large {
+    width: auto;
+  }
+
+  .btn-large {
+    width: auto;
+  }
+}
+
+/* ---------- ORDINATEURS (à partir de 900px) ---------- */
+@media (min-width: 900px) {
+  body {
+    padding-bottom: 0; /* plus de barre mobile sur ordinateur */
+  }
+
+  .bottom-nav,
+  .hamburger {
+    display: none;
+  }
+
+  .nav-desktop {
+    display: flex;
+    align-items: center;
+  }
+
+  /* Hero sur deux colonnes */
+  .hero-inner {
+    flex-direction: row;
+    align-items: center;
+    gap: 48px;
+  }
+
+  .hero-text {
+    flex: 1;
+  }
+
+  .hero-image {
+    flex: 1;
+  }
+
+  .hero-image img {
+    height: 420px;
+  }
+
+  .hero h1 {
+    font-size: 44px;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+
+  .page-header h1 {
+    font-size: 34px;
+  }
+
+  .whatsapp-float {
+    bottom: 24px;
+    right: 24px;
+  }
+
+  .back-to-top {
+    bottom: 24px;
+    right: 86px;
+  }
+
+  .steps {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .step {
+    flex: 1 1 calc(33% - 14px);
+    flex-direction: column;
+  }
+
+  /* À propos sur deux colonnes */
+  .about-grid {
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .about-image,
+  .about-text {
+    flex: 1;
+  }
+
+  .about-image img {
+    height: 360px;
+  }
+}
+
+/* ---------- GRANDS ÉCRANS (à partir de 1200px) ---------- */
+@media (min-width: 1200px) {
+  .container {
+    padding: 0 24px;
+  }
+
+  .hero h1 {
+    font-size: 50px;
+  }
+
+  .hero-image img {
+    height: 460px;
+  }
+}
